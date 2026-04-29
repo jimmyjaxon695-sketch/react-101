@@ -1,0 +1,61 @@
+.hobbies-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hobbies-container h2 {
+  text-align: center;
+  color: #d41a14;
+  margin-bottom: 30px;
+  font-size: 28px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.hobbies-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hobby-item {
+  padding: 15px 20px;
+  margin-bottom: 12px;
+  background-color: #ffffff;
+  border-left: 4px solid #3498db;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #2c3e50;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.hobby-item:hover {
+  transform: translateX(8px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Highlight top 3 hobbies */
+.hobby-item.top-three {
+  background: linear-gradient(90deg, #ff6b6b 0%, #ff8e72 100%);
+  color: #ffffff;
+  border-left-color: #1101e9;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+}
+
+.hobby-item.top-three:hover {
+  box-shadow: 0 6px 20px rgba(160, 23, 57, 0.6);
+  transform: translateX(10px) scale(1.02);
+}
+
+.hobby-item.top-three::before {
+  content: '⭐ ';
+  margin-right: 8px;
+}
